@@ -1,1 +1,11 @@
-# Afya
+# Afya (Afiya) : suite de logiciels médicaux
+
+Dépôt privé. **Aucun code pour l'instant** : le plan attend la validation du propriétaire.
+
+| Document | Contenu |
+|---|---|
+| [1. Réutilisation](docs/01-reutilisation.md) | Ce qui se reprend de Jana, `lib` et JawlaDev, et les écarts à trancher |
+| [2. Architecture](docs/02-architecture.md) | Schéma, tables, passerelle, sauvegarde, licences |
+| [3. Risques et questions](docs/03-risques-et-questions.md) | À lire pour valider |
+| [4. Phase 1a](docs/04-phase-1a.md) | Découpage en étapes testables |
+| [Cahier des charges](docs/cahier-des-charges/) | Documents d'origine |
