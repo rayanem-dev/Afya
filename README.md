@@ -12,4 +12,5 @@ Dépôt privé. **Aucun code pour l'instant** : le plan attend la validation du 
 | [6. Modèle du noyau](docs/06-modele-noyau.md) | Tables, champs, rôles, caisse |
 | [7. Licence hors ligne](docs/07-licence.md) | Format, activation, états |
 | [8. Modules et échanges](docs/08-schema-modules.md) | Dépendances, schémas, événements |
+| [9. Services en ligne et console](docs/09-services-en-ligne-et-console.md) | Registre des licences, contrat adapté |
 | [Cahier des charges](docs/cahier-des-charges/) | Documents d'origine |

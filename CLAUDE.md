@@ -16,4 +16,4 @@ Source : `rayanem-dev/JawlaDev`, `docs/NOUVELLE-APPLICATION.md` (à relire avant
 - Version `AAAA.MM.JJ.n` avec `version.json`, `nouveautes.json`, `naim-kb.json`.
 - Prix et offres saisis par le propriétaire ; aucune donnée réelle dans les démos, captures et kit.
 - Aucune donnée de santé hors du serveur du client, ni hébergement de données patients sans décision écrite du propriétaire ; sauvegardes chiffrées ; journal des accès.
-- **À arbitrer avec JawlaDev** : ce qui suppose une application en ligne (PHP / MySQL, `<nom>.jawladev.com`, console signée, TWA, démo en ligne) alors qu'Afya s'installe chez le client.
+- Logiciel local hors ligne : TypeScript + PostgreSQL (position de JawlaDev, à confirmer par le propriétaire) ; pas de TWA ; services en ligne et console : `docs/09-services-en-ligne-et-console.md`.
