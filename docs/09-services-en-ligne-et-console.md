@@ -1,6 +1,6 @@
 # 9. Services en ligne et contrat avec la console
 
-Étude, sans code. Réponses de la session JawlaDev du 24/12/2026, **provisoires jusqu'à confirmation du propriétaire**.
+Étude, sans code. Réponses de la session JawlaDev du 24/12/2026, la pile et l'émission manuelle des licences ont été **validées par le propriétaire**.
 
 ## Position sur la pile
 TypeScript + PostgreSQL chez le client (exception à la règle PHP / MySQL, qui vise les applications hébergées). Contraintes : installation en un clic, mises à jour et sauvegardes simples pour un non-technicien, tout documenté.
@@ -30,14 +30,14 @@ Différence : l'application interrogée est le **registre des licences**, pas le
 | `version_vue`, `derniere_connexion` | Seulement si l'installation a contacté le serveur |
 | `licence.serie`, `serie_vue` | Licence émise et licence réellement en place (ajout) |
 
-Actions (`evaluation`, `licence` : prolonger, fin, suspendre, réactiver, convertir) : elles modifient le registre et produisent une nouvelle licence signée.
+Actions (`evaluation`, `licence` : prolonger, fin, suspendre, réactiver, convertir) : elles modifient le registre ; la nouvelle licence est signée à la main par le propriétaire.
 
 ## Ce que l'installation hors ligne change
 - Une prolongation arrive par synchronisation **ou par import d'un fichier** (voir [7](07-licence.md)).
 - Une suspension ne s'applique qu'à la prochaine synchronisation, et **jamais** si le PC ne se connecte pas. La console doit afficher « en attente » tant que `serie_vue` est en retard.
 - `evaluation` : pas d'e-mail de mot de passe ; le service envoie le lien de l'installateur et la licence d'essai.
 - La synchronisation est facultative et envoie : identifiant de licence, série, version, modules. Jamais de donnée patient.
-- Le serveur de licences doit signer : sa clé est plus exposée qu'une clé gardée hors ligne. À décider (clé distincte limitée aux essais et renouvellements, ou émission manuelle).
+- **Décidé :** émission manuelle, la clé de signature n'est pas sur le serveur. Une action de la console est donc une demande, « en attente » jusqu'à ce que le propriétaire émette et dépose la licence signée.
 
 ## Téléphones
 Pas de TWA pour le logiciel local. En Wi-Fi : PWA ou application dédiée, après l'essai technique HTTPS.

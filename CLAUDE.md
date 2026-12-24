@@ -16,4 +16,7 @@ Source : `rayanem-dev/JawlaDev`, `docs/NOUVELLE-APPLICATION.md` (à relire avant
 - Version `AAAA.MM.JJ.n` avec `version.json`, `nouveautes.json`, `naim-kb.json`.
 - Prix et offres saisis par le propriétaire ; aucune donnée réelle dans les démos, captures et kit.
 - Aucune donnée de santé hors du serveur du client, ni hébergement de données patients sans décision écrite du propriétaire ; sauvegardes chiffrées ; journal des accès.
-- Logiciel local hors ligne : TypeScript + PostgreSQL (position de JawlaDev, à confirmer par le propriétaire) ; pas de TWA ; services en ligne et console : `docs/09-services-en-ligne-et-console.md`.
+- Logiciel local hors ligne : TypeScript + PostgreSQL (validé par le propriétaire) ; pas de TWA ; services en ligne et console : `docs/09-services-en-ligne-et-console.md`.
+
+## Décisions du propriétaire
+Voir `docs/10-recommandations.md` : pilote = le premier prêt à essayer (à égalité, orthophoniste) ; installateur `.exe` sans Docker ; téléphones après la visite et l'essai HTTPS ; licence vérifiée hors ligne ; émission manuelle, clé de signature hors du serveur.

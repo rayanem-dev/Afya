@@ -1,4 +1,6 @@
-# 10. Vos six décisions : mes recommandations
+# 10. Les six décisions
+
+**Les six recommandations ci-dessous ont été acceptées par le propriétaire.** Restent à connaître : le métier réel du pilote et les téléphones utilisés.
 
 | Décision | Recommandation | Pourquoi | Ce que vous acceptez | Ce qui ferait changer d'avis |
 |---|---|---|---|---|
