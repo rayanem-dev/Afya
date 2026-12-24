@@ -18,4 +18,6 @@ Dépôt privé. **Aucun code pour l'instant** : le plan attend la validation du 
 | [12. Démonstration fictive](docs/12-demonstration-fictive.md) | Scénario |
 | [13. Guide de visite](docs/13-guide-de-visite.md) | Chez le pilote |
 | [Trames juridiques](docs/juridique/README.md) | À valider par un juriste |
+| [14. Fiche vitrine](docs/14-fiche-vitrine.md) | Brouillon FR / EN / AR, non publié |
+| [15. Décisions restantes](docs/15-decisions-restantes.md) | Ce qui vous attend |
 | [Cahier des charges](docs/cahier-des-charges/) | Documents d'origine |
