@@ -21,7 +21,7 @@ La passerelle est donc à construire entièrement. Si elle existe dans un autre 
 | `core/audit.js` : journal des actes sensibles | Principe ; ajouter les **lectures** et l'interdiction d'effacer au niveau de la base | Moyen |
 | `core/profils.js` : profils et droits vérifiés dans le noyau | Principe | Moyen |
 | `core/import.js`, `csv.js` : import CSV / Excel avec simulation | Import des patients | Moyen |
-| `src/i18n.ts` : FR / AR, droite à gauche | Même méthode | Faible |
+| `src/i18n.ts` : FR / AR, droite à gauche | Même méthode, plus l'anglais | Faible |
 | Signature des mises à jour | Mises à jour d'Afya | Faible |
 | Envoi de fichiers en multipart, en-tête `Authorization` (`docs/SERVICE.md`) | Pièges déjà connus de l'hébergement | — |
 

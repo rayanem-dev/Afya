@@ -6,3 +6,14 @@ Répondre et écrire les commits en français. Lire `README.md` et `docs/`.
 - Réutiliser Jana et `lib` ; en cas d'écart avec le cahier des charges : comparer, donner un avis, demander.
 - Ne pas modifier les autres projets (dont Sijil). Ne rien publier ni déployer sans accord.
 - Données fictives uniquement. N'inventer aucune règle légale ou médicale ; signaler ce qu'on ne sait pas.
+
+## Règles JawlaDev (décision du propriétaire, 24/12/2026 : suivre JawlaDev)
+Source : `rayanem-dev/JawlaDev`, `docs/NOUVELLE-APPLICATION.md` (à relire avant chaque livraison).
+- Commits en français. Interface : français (source), anglais, arabe (droite à gauche), aucune traduction manquante.
+- Dépôt privé ; aucune adresse `github.io` ni `raw.githubusercontent.com` ; aucun secret dans un dépôt ou une conversation.
+- Briques de `rayanem-dev/lib` copiées telles quelles (`basdepage`, `boutoninstaller`, `naim`, `themedynamique`, `sauvegardes`).
+- Boutons flottants : jamais de superposition (ordinateur et 390 px, trois langues, clair et sombre).
+- Version `AAAA.MM.JJ.n` avec `version.json`, `nouveautes.json`, `naim-kb.json`.
+- Prix et offres saisis par le propriétaire ; aucune donnée réelle dans les démos, captures et kit.
+- Aucune donnée de santé hors du serveur du client, ni hébergement de données patients sans décision écrite du propriétaire ; sauvegardes chiffrées ; journal des accès.
+- **À arbitrer avec JawlaDev** : ce qui suppose une application en ligne (PHP / MySQL, `<nom>.jawladev.com`, console signée, TWA, démo en ligne) alors qu'Afya s'installe chez le client.

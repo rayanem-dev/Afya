@@ -6,12 +6,12 @@ Préalable : visite du pilote et réponses aux questions 1 à 5. Si le pilote es
 |---|---|---|
 | 0 | Essai technique : HTTPS local, caméra d'un téléphone, PostgreSQL embarqué sous Windows | Résultats écrits, choix confirmés |
 | 1 | Squelette : dépôt, schémas, rôles de base, tests automatiques | Un accès d'un module à un autre fait échouer les tests |
-| 2 | Comptes, rôles, sessions, journal ; FR / AR dès ce premier écran | Droits testés par rôle ; journal impossible à modifier |
+| 2 | Comptes, rôles, sessions, journal ; FR / EN / AR dès ce premier écran | Droits testés par rôle ; journal impossible à modifier |
 | 3 | Licence et activation des modules | Signature, expiration, horloge reculée testées hors ligne |
-| 4 | Établissement, sites, patients, alertes, consentements | Recherche FR / AR ; alerte en rouge ; consentement daté |
+| 4 | Établissement, sites, patients, alertes, consentements | Recherche FR / EN / AR ; alerte en rouge ; consentement daté |
 | 5 | Événements | Panne simulée : rien de perdu ni traité deux fois |
 | 6 | Caisse : factures, encaissements, échéances, reste à payer | Correction par nouvelle ligne avec motif ; caisse sans accès médical |
-| 7 | Documents et impression : en-têtes, A4 / A5, pré-imprimé, PDF | Essai papier FR et AR |
+| 7 | Documents et impression : en-têtes, A4 / A5, pré-imprimé, PDF | Essai papier FR, EN et AR |
 | 8 | Agenda : rendez-vous, récurrence, liste d'attente | Séances créées seules ; créneau libéré proposé |
 | 9 | Dossier, consultations, plan de traitement, prescriptions de séances | Alerte avant la dernière séance |
 | 10 | Ordonnances et autres documents, types, reprise, historique | Parcours complet d'un patient fictif |
