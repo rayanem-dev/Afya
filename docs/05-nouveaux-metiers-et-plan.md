@@ -1,6 +1,6 @@
 # 5. Nouveaux métiers, idées et plan
 
-Proposition à valider. **nexovya.online n'a pas encore été lu** (accès réseau bloqué) : aucune idée ci-dessous n'en vient, hormis le parcours « Essayer gratuitement » noté dans la vitrine JawlaDev.
+Proposition à valider. Sources : votre cahier des charges et le catalogue public de nexovya.online, lu le 24/12/2026. Ce sont les annonces du vendeur, non essayées. Idées à concevoir à notre façon, sans reprendre ses écrans ni ses textes.
 
 ## Les quatre métiers
 Des **extensions** du Cabinet : elles réutilisent agenda, dossier, documents et caisse, et ajoutent leurs propres tables. Elles passent par l'interface publique du Cabinet, jamais par ses tables. C'est un ajout à vos règles d'indépendance, à valider.
@@ -20,18 +20,25 @@ Ces listes sont des hypothèses, à confirmer avec un professionnel de chaque m�
 3. **Fiches configurables** par métier, sans modifier le noyau.
 4. **Devis** dans la caisse.
 
-## Idées à ajouter (absentes de votre cahier)
+## Idées à ajouter
+Ce que votre cahier prévoit déjà (liste d'attente, récurrence, alerte de fin de prescription, allergies en rouge, inventaire aveugle, téléphone par code à 6 chiffres) n'est pas répété.
+
 | Groupe | Idée | Quand |
 |---|---|---|
-| Accueil | Salle d'attente en direct entre secrétaire et praticien | 1a |
-| Caisse | Devis accepté puis facturé | 1a |
-| Saisie | Modèles de comptes rendus par métier | 1a, puis par métier |
-| Vente | Mode démonstration avec données fictives ; un seul bouton « Essayer gratuitement » | Avant la 1re vente |
-| Patient | Prise de rendez-vous en ligne | Option : un serveur garderait des données, à étudier |
-| Saisie | Dictée vocale | Option : seulement si le traitement reste sur le PC |
-| Imagerie | Visionneuse DICOM | Avec la radiologie |
+| Accueil | Salle d'attente du jour, partagée secrétaire et praticien | 1a |
+| Accueil | Liste des rendez-vous de demain à appeler | 1a |
+| Agenda | Régénérer des séances sans toucher à celles déplacées à la main ; séances de groupe | 1a |
+| Caisse | Devis, puis facture ; écran des restes à encaisser ; montant en lettres | 1a |
+| Caisse | Paiement au mois, à la séance ou à la journée | Avec les spécialités |
+| Documents | Compte rendu signé non modifiable (on en refait un) ; attestation de soins | 1a |
+| Documents | QR code de vérification sur les attestations | Plus tard |
+| Pilotage | Statistiques mensuelles simples | 1a |
+| Orthophonie | Courbe de progrès, exercices à la maison | Phase 2 |
+| Centre pour enfants | Salles et groupes, formules d'accueil, grille d'évaluation propre au centre, journal des incidents | Phase 2, si demandé |
+| Vétérinaire | Temps d'attente lait / viande sur l'ordonnance, registre des délivrances, certificats, élevages, vente en gros à clients agréés | Phase 4, règles à vérifier avec un vétérinaire |
+| Vente | Mode démonstration avec données fictives ; une page par métier avec réponses aux objections | Avant la 1re vente |
 
-Vues dans des résumés de recherche sur d'autres éditeurs (non vérifié) : salle d'attente, rendez-vous en ligne, dictée vocale, DICOM.
+Pour mémoire : Nexovya vend des logiciels séparés par métier, sans internet ni abonnement, entre 9 000 et 46 000 DA (dentaire 25 000, orthophonie 24 000, vétérinaire 28 000, psycho 12 000). Son « NexoPsy » vise un centre pour enfants, pas un cabinet de psychologue. Différences possibles pour Afya : un seul socle avec modules, arabe et français, comptes et journal, accès à distance, sauvegarde chiffrée.
 
 ## Plan proposé
 | Phase | Contenu |
