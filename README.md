@@ -8,4 +8,5 @@ Dépôt privé. **Aucun code pour l'instant** : le plan attend la validation du 
 | [2. Architecture](docs/02-architecture.md) | Schéma, tables, passerelle, sauvegarde, licences |
 | [3. Risques et questions](docs/03-risques-et-questions.md) | À lire pour valider |
 | [4. Phase 1a](docs/04-phase-1a.md) | Découpage en étapes testables |
+| [5. Nouveaux métiers et plan](docs/05-nouveaux-metiers-et-plan.md) | Dentiste, vétérinaire, orthophoniste, psychologue ; idées ; ordre |
 | [Cahier des charges](docs/cahier-des-charges/) | Documents d'origine |
