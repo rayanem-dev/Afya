@@ -13,4 +13,9 @@ Dépôt privé. **Aucun code pour l'instant** : le plan attend la validation du 
 | [7. Licence hors ligne](docs/07-licence.md) | Format, activation, états |
 | [8. Modules et échanges](docs/08-schema-modules.md) | Dépendances, schémas, événements |
 | [9. Services en ligne et console](docs/09-services-en-ligne-et-console.md) | Registre des licences, contrat adapté |
+| [10. Recommandations](docs/10-recommandations.md) | Vos six décisions |
+| [11. Maquettes](docs/11-maquettes.md) | Écrans principaux |
+| [12. Démonstration fictive](docs/12-demonstration-fictive.md) | Scénario |
+| [13. Guide de visite](docs/13-guide-de-visite.md) | Chez le pilote |
+| [Trames juridiques](docs/juridique/README.md) | À valider par un juriste |
 | [Cahier des charges](docs/cahier-des-charges/) | Documents d'origine |
